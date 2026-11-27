@@ -63,3 +63,7 @@ release/
 outputs/
 *.log
 *.tsbuildinfo
+
+!.openai/
+.openai/*
+!.openai/hosting.json
