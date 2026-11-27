@@ -1,0 +1,1 @@
+ALTER TABLE `flow_tasks` ADD `checklist` text DEFAULT '[]' NOT NULL;

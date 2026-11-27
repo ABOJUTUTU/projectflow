@@ -1,0 +1,17 @@
+export const STATUSES = ["backlog", "todo", "in_progress", "review", "done"] as const;
+export const PRIORITIES = ["urgent", "high", "medium", "low"] as const;
+export const ROLES = ["owner", "admin", "member", "viewer"] as const;
+export type TaskStatus = typeof STATUSES[number];
+export type TaskPriority = typeof PRIORITIES[number];
+export type WorkspaceRole = typeof ROLES[number];
+export type FlowUser = { id: string; name: string; email: string; onboarded: boolean };
+export type FlowWorkspace = { id: string; name: string; slug: string; role: WorkspaceRole };
+export type FlowMember = { id: string; userId: string; name: string; email: string; role: WorkspaceRole };
+export type FlowProject = { id: string; name: string; color: string; description: string };
+export type TaskChecklistItem = { id: string; text: string; done: boolean };
+export type FlowTask = { id: string; projectId: string; title: string; description: string; status: TaskStatus; priority: TaskPriority; assigneeId: string | null; startDate: string | null; dueDate: string | null; labels: string[]; checklist: TaskChecklistItem[]; dependencyId: string | null; version: number; createdAt: string; updatedAt: string; createdBy: string };
+export type FlowComment = { id: string; taskId: string; userId: string; body: string; createdAt: string; name: string };
+export type FlowActivity = { id: string; taskId: string | null; userId: string; body: string; createdAt: string; name: string };
+export type FlowNotification = { id: string; taskId: string | null; body: string; read: boolean; createdAt: string };
+export type FlowInvite = { id: string; email: string; role: WorkspaceRole; expiresAt: string };
+export type FlowState = { user: FlowUser; workspaces: FlowWorkspace[]; workspace: FlowWorkspace | null; members: FlowMember[]; projects: FlowProject[]; tasks: FlowTask[]; comments: FlowComment[]; activity: FlowActivity[]; notifications: FlowNotification[]; invites: FlowInvite[]; revision: number };

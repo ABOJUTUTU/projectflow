@@ -1,0 +1,25 @@
+.app-shell .sidebar{height:100vh;height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column;padding-bottom:0}
+.app-shell .sidebar>.brand,.app-shell .sidebar>.workspace-switch{flex-shrink:0}
+.app-shell .sidebar-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--border) transparent;padding-bottom:18px}
+.app-shell .sidebar-scroll .project-nav{overflow:visible;max-height:none;flex:none;min-height:0}
+.app-shell .sidebar-scroll .invite-callout{margin:22px 0 0;width:100%}
+.app-shell .sidebar-bottom{flex:0 0 auto;margin-top:0;padding-top:0}
+.app-shell .sidebar-bottom .account-row{margin-bottom:0}
+.app-shell .sidebar-bottom .account-row>span{min-width:0}
+.app-shell .sidebar-bottom .account-row strong,.app-shell .sidebar-bottom .account-row small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.app-shell .profile-menu{position:relative;flex-shrink:0;display:block}
+.app-shell .profile-menu-trigger{display:flex;align-items:center;gap:8px;min-height:42px;padding:4px 7px 4px 4px;border:1px solid var(--border);border-radius:12px;background:var(--panel);color:var(--muted)}
+.app-shell .profile-menu-trigger:hover,.app-shell .profile-menu-trigger[aria-expanded=true]{background:color-mix(in srgb,var(--purple) 7%,var(--panel));border-color:color-mix(in srgb,var(--purple) 35%,var(--border))}
+.app-shell .profile-avatar{display:grid;place-items:center;flex-shrink:0;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--purple) 12%,var(--panel));color:var(--purple);font-size:12px;font-weight:750;letter-spacing:.1px}
+.app-shell .profile-menu-panel{position:absolute;top:calc(100% + 12px);right:0;z-index:70;width:292px;max-width:calc(100vw - 32px);padding:8px;background:var(--panel);border:1px solid var(--border);border-radius:16px;box-shadow:0 16px 48px #0d214429;color:var(--text);text-align:left}
+.app-shell .profile-menu-identity{display:flex;align-items:center;gap:12px;padding:14px 10px 18px;border-bottom:1px solid var(--border)}
+.app-shell .profile-menu-identity>.profile-avatar{width:40px;height:40px;font-size:14px}
+.app-shell .profile-menu-identity>div{min-width:0;display:flex;flex-direction:column;gap:4px}
+.app-shell .profile-menu-identity strong{font-size:14px;font-weight:750;overflow-wrap:anywhere}
+.app-shell .profile-menu-identity div>span{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.app-shell .profile-menu-options{padding:7px 0}
+.app-shell .profile-menu-options button,.app-shell .profile-menu-options a{display:flex;align-items:center;gap:11px;width:100%;border-radius:9px;padding:12px 11px;color:var(--text);font-size:13px;font-weight:600;text-align:left;min-height:44px}
+.app-shell .profile-menu-options button:hover,.app-shell .profile-menu-options a:hover,.app-shell .profile-menu-options button:focus,.app-shell .profile-menu-options a:focus{background:color-mix(in srgb,var(--purple) 9%,var(--panel));color:var(--purple);outline:none}
+.app-shell .profile-menu-signout{border-top:1px solid var(--border);padding-bottom:0}
+@media(max-height:640px){.app-shell .sidebar{padding-top:18px}.app-shell .sidebar>.workspace-switch{margin-top:20px;margin-bottom:16px}.app-shell .sidebar-scroll .invite-callout{margin-top:16px}}
+@media(max-width:760px){.app-shell .top-actions{gap:10px}.app-shell .profile-menu-trigger{min-height:36px;padding:3px 5px 3px 3px;gap:3px;border-radius:10px}.app-shell .profile-avatar{height:28px;width:28px;font-size:10px}.app-shell .profile-menu-panel{top:calc(100% + 13px);width:280px}.app-shell .topbar .breadcrumbs{min-width:0}.app-shell .topbar .sync-indicator{display:none}}
